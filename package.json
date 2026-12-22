@@ -34,5 +34,5 @@
     "vitest": "^5.1.2"
   },
   "repository": { "type": "git", "url": "git+https://github.com/meysammahfouzi/persian-kit.git" },
-  "license": "UNLICENSED"
+  "license": "MIT"
 }

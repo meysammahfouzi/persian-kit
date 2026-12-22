@@ -45,3 +45,7 @@ npm run lint && npm run typecheck && npm test && npm run build
 ```
 
 Releases: bump the version by hand (`npm version --no-git-tag-version`), rename the changelog's `[Unreleased]`, merge, then tag the squash commit on `main` (`git tag vX.Y.Z && git push origin vX.Y.Z`). Consumers pin that tag.
+
+## License
+
+[MIT](LICENSE)
