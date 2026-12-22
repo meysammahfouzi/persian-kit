@@ -19,4 +19,3 @@ Public API is `src/index.ts`; tests sit beside the code. `dist/` is built by `pr
 - Changelog: `CHANGELOG.md` (hand-written, `## [Unreleased]` on top)
 - Checks: npm run lint && npm run typecheck && npm test && npm run build
 - Deploy: none: a git tag on main is the release (`git tag vX.Y.Z && git push origin vX.Y.Z`); consumers pin the tag. Never publish to a registry.
-- **First release:** `package.json` is already `1.0.0`. The first release must not bump it: only rename `## [Unreleased]` to `## 1.0.0 - <date>`, then tag `v1.0.0` on main's squash commit. Later releases bump by hand.

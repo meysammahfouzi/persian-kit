@@ -7,7 +7,7 @@ What is left to reach the next milestone, by phase. Check items off as they land
 - [x] Digit, number, Jalali conversion and calendar helpers with tests
 - [x] Typed-date parsing, month and weekday names
 - [x] CI (lint, typecheck, tests, build), README, CHANGELOG
-- [ ] Merge and tag `v1.0.0`
+- [x] Merge and tag `v1.0.0`
 
 ## Phase 2: later
 

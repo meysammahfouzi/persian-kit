@@ -4,6 +4,8 @@ Hand-written, grouped under **Feature** / **Bug fix** / **Improvement**. Newest 
 
 ## [Unreleased]
 
+## 1.0.0 - 2026-12-22
+
 ### Feature
 - First version: digits and number parsing and formatting, ISO to Jalali conversion with time zones, month lengths, weekdays, month grid and month/day shifting.
 - `toLatinDigits` for Persian and Arabic-Indic digits.
